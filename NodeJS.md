@@ -32,9 +32,11 @@ Asynchronous version is `emitter.on('numberAdded', n => setImmediate(() => conso
     console.log(user.name); // alexey
     console.log(user.getFullName()); //alexey semidotsky
 
-# fs module
+# File System 
 
-## Reading a file
+## fs module
+
+### Reading a file
     const fs = require('fs' )
     fs.readFile('/path/to/file', (err, data) => {
        // do something with data
@@ -44,7 +46,7 @@ Synchronous
     const fs = require('fs' )
     const data = fs.readFileSync('/path/to/file')
 
-## Writing a file
+### Writing a file
 
     const fs = require('fs' )
     fs.writeFile('/path/to/file', data, (err) => {
@@ -52,3 +54,47 @@ Synchronous
     })
     
     // writeFileSync - sync version
+
+### Watching files
+
+    const fs = require('fs')
+    const watcher = fs.watch( '/path/to/folder')
+    watcher.on(' change' , function(event, filename) {
+      console.log(`${event} on file ${filename}`)
+    })
+
+## path module
+
+    const path = require('path')
+    const fullPath = path.join('/path/to/folder', 'README.md')
+    // const fullPath = path.join(__dirname, 'README.md')
+
+Decomposing a full path in parts:
+
+    const path = require('path')
+    const parts = path.parse('/path/to/a/file.txt')
+    console.log(parts)
+
+# Streams
+
+## Readable streams
+
+    const fs = require('fs');
+    const http = require('http');
+    const server = http.createServer((request, response) => {
+       response.writeHead( 200, {'Content-Type': 'text/html'});
+       var stream = fs.createReadStream( './index.html' );
+       stream.pipe(response);
+    });
+    server.listen(8000);
+
+## Readable streams
+
+    const fs = require('fs');
+    var sourceFile = fs.createReadStream('path/to/source.txt');
+    var destinationFile = fs.createWriteStream('path/to/dest.txt');
+      sourceFile.on('data', function(chunk) {
+      destinationFile.write(chunk);
+    });
+
+# HTTP
