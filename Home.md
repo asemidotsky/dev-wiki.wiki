@@ -15,7 +15,7 @@
 
 ## Technologies, Frameworks
 
-* [NodeJS](/wiki/NodeJS)
+* [NodeJS](/AlekseiSemidotskii/dev-wiki/wiki/NodeJS)
 * AngularJS (1.x)
 * Angular 2
 
