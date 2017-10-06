@@ -1,3 +1,17 @@
+- [General concepts](#general-concepts)
+- [Event emitters](#event-emitters)
+- [Modules](#modules)
+- [File System](#file-system) 
+  - [fs module](#fs-module)
+    - [Reading a file](#reading-a-file)
+    - [Writing a file](#writing-a-file)
+    - [Watching files](#watching-files)
+  - [path module](#path-module)
+- [Streams](#streams)
+  - [Readable streams](#readable-streams)
+  - [Writable streams](#writable-streams)
+- [HTTP](#http)
+
 # General concepts
 
 * Event driven
@@ -88,7 +102,7 @@ Decomposing a full path in parts:
     });
     server.listen(8000);
 
-## Readable streams
+## Writable streams
 
     const fs = require('fs');
     var sourceFile = fs.createReadStream('path/to/source.txt');
