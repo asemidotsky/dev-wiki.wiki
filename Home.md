@@ -1,28 +1,16 @@
-# Development wiki
+**Knowledge is Power.**
 
-## Acrhitecture and Design
+Architecture, languages, technologies, practices and other interesting things related to software development.
 
-* Microservices
-* API design
-* Design Patters
-* Enterprise Patterns
-
-## Languages
-
-* C#
-* JavaScript
-* TypeScript
-
-## Technologies, Frameworks
-
-* [NodeJS](/AlekseiSemidotskii/dev-wiki/wiki/NodeJS)
-* AngularJS (1.x)
-* Angular 2
-
-## Databases
-
-## Alghoritms and Data Structures
-
-## Practices and Methodologies
-
-## Code style guides
+# TODO
+* Search - https://github.com/algolia/docsearch
+* Filter on sidebar
+* Global NAV menu in left, "In this article content - right"
+* Edit button to GitHub page
+* Share article button
+* About me links
+  * BIO
+  * Linkedin
+  * To badges page
+  * Stackoverflow
+  * Github
