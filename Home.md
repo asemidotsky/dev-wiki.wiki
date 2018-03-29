@@ -3,7 +3,9 @@
 Architecture, languages, technologies, practices and other interesting things related to software development.
 
 # TODO
+* Improve layout for mobile devices: logo, search, hamburger
 * Share article button
+* Comments with [Disqus](https://disqus.com/)
 * About me links
   * BIO: projects
 * May be in future
