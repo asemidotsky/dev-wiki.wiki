@@ -4,13 +4,14 @@ Architecture, languages, technologies, practices and other interesting things re
 
 # TODO
 * Search - https://github.com/algolia/docsearch
-* Filter on sidebar
-* Global NAV menu in left, "In this article content - right"
-* Edit button to GitHub page
 * Share article button
 * About me links
-  * BIO
   * Linkedin
-  * To badges page
   * Stackoverflow
   * Github
+  * BIO: projects
+  * To badges page
+* May be in future
+  * Global NAV menu in left, "In this article content - right"
+  * Filter on sidebar
+  * Edit button to GitHub page
