@@ -3,6 +3,7 @@
 Architecture, languages, technologies, practices and other interesting things related to software development.
 
 # TODO
+* Add link groups in Header
 * Improve layout for mobile devices: logo, search, hamburger
 * Share article button
 * Comments with [Disqus](https://disqus.com/)
